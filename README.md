@@ -21,11 +21,11 @@ Exploring architecture, automation, and the intersection of logic and design.
 
 <p align="center">
   <!-- Languages -->
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript" /><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript" />
   <!-- Frontend -->
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,chakraui" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,chakraui" />
   <!-- Backend -->
-  <img src="https://skillicons.dev/icons?i=nestjs,nodejs" /><br/>
+  <img src="https://skillicons.dev/icons?i=nestjs,nodejs" />
   <!-- Tools -->
   <img src="https://skillicons.dev/icons?i=github,postman,vscode,linux" />
 </p>
